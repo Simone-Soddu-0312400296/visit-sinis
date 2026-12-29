@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Sinis – Accedi</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="46" height="28">Visit Sinis</a>
+        <nav>
+            <a href="index.html">Visite</a>
+            <a href="catalogo.html">Catalogo</a>
+            <a href="profilo.html">Profilo</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Accedi o crea un account</h1>
+        <p>Con un account prenoti le visite, ritrovi i tuoi codici e lasci un parere dopo la visita.</p>
+
+        <div class="accesso">
+            <div class="pannello">
+                <h2>Accedi</h2>
+                <form id="login">
+                    <label>Email <input type="email" name="email" autocomplete="email" required></label>
+                    <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+                    <button type="submit">Accedi</button>
+                </form>
+                <div id="esito-login" class="messaggio"></div>
+            </div>
+
+            <div class="pannello">
+                <h2>Crea un account</h2>
+                <form id="registrazione">
+                    <label>Nome <input name="nome" autocomplete="given-name" required></label>
+                    <label>Cognome <input name="cognome" autocomplete="family-name" required></label>
+                    <label>Email <input type="email" name="email" autocomplete="email" required></label>
+                    <label>Password, almeno 8 caratteri <input type="password" name="password" minlength="8" autocomplete="new-password" required></label>
+                    <button type="submit">Crea account</button>
+                </form>
+                <div id="esito-registrazione" class="messaggio"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>Visit Sinis è la piattaforma di prenotazione della Fondazione Sinis Turismo, Cabras (OR).</footer>
+
+    <script src="js/comune.js"></script>
+    <script src="js/accesso.js"></script>
+</body>
+</html>

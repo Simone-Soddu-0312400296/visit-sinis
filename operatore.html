@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Sinis – Ingressi</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+    <header>
+        <span class="logo"><img src="img/logo.svg" alt="" width="46" height="28">Visit Sinis</span>
+        <nav>
+            <a href="operatore.html">Ingressi</a>
+            <a href="admin.html" id="link-dashboard" hidden>Dashboard</a>
+            <a href="#" id="esci">Esci</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Prenotazioni del giorno</h1>
+
+        <div class="filtri">
+            <label>Data <input type="date" id="data"></label>
+            <label>Luogo
+                <select id="sito">
+                    <option value="">Tutti i luoghi</option>
+                    <option value="1">Museo civico di Cabras</option>
+                    <option value="2">Area di scavo di Mont'e Prama</option>
+                    <option value="3">Area archeologica di Tharros</option>
+                    <option value="4">Percorso degli stagni del Sinis</option>
+                </select>
+            </label>
+        </div>
+
+        <div id="esito" class="messaggio"></div>
+        <div class="tabella" id="elenco"></div>
+    </main>
+
+    <footer>Visit Sinis è la piattaforma di prenotazione della Fondazione Sinis Turismo, Cabras (OR).</footer>
+
+    <script src="js/comune.js"></script>
+    <script src="js/operatore.js"></script>
+</body>
+</html>

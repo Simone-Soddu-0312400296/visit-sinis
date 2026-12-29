@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Sinis – Prenota</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="46" height="28">Visit Sinis</a>
+        <nav>
+            <a href="index.html">Visite</a>
+            <a href="catalogo.html">Catalogo</a>
+            <a href="profilo.html">Profilo</a>
+        </nav>
+    </header>
+
+    <main>
+        <p class="piccolo" id="sito"></p>
+        <h1 id="titolo"></h1>
+        <p id="descrizione"></p>
+        <ul class="dati" id="dettagli"></ul>
+
+        <div class="prenotazione-layout">
+            <div>
+                <h2>Scegli giorno e orario</h2>
+                <div id="giorni"></div>
+            </div>
+
+            <div class="pannello" id="prenota">
+                <h2>La tua prenotazione</h2>
+                <form id="modulo">
+                    <p id="scelta">Scegli un orario dall'elenco.</p>
+                    <label>Persone
+                        <input type="number" id="persone" min="1" max="10" value="2">
+                    </label>
+                    <div class="riepilogo">
+                        Totale
+                        <div class="totale" id="totale"></div>
+                    </div>
+                    <button type="submit">Conferma prenotazione</button>
+                </form>
+                <div id="esito" class="messaggio"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>Visit Sinis è la piattaforma di prenotazione della Fondazione Sinis Turismo, Cabras (OR).</footer>
+
+    <script src="js/comune.js"></script>
+    <script src="js/visita.js"></script>
+</body>
+</html>

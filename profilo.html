@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Sinis – Profilo</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="46" height="28">Visit Sinis</a>
+        <nav>
+            <a href="index.html">Visite</a>
+            <a href="catalogo.html">Catalogo</a>
+            <a href="profilo.html">Profilo</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1 id="nome">Il tuo profilo</h1>
+        <p id="email"></p>
+        <button type="button" class="secondario" id="esci">Esci</button>
+
+        <div id="esito" class="messaggio"></div>
+
+        <section>
+            <h2>Le mie prenotazioni</h2>
+            <p>Mostra il codice all'ingresso. Puoi annullare una prenotazione fino al giorno della visita.</p>
+
+            <div id="box-feedback" class="pannello" hidden>
+                <h2 id="titolo-feedback"></h2>
+                <form id="feedback">
+                    <label>Voto
+                        <select name="voto">
+                            <option value="5">5, ottima</option>
+                            <option value="4">4, buona</option>
+                            <option value="3">3, discreta</option>
+                            <option value="2">2, scarsa</option>
+                            <option value="1">1, pessima</option>
+                        </select>
+                    </label>
+                    <label>Commento <textarea name="commento" rows="3"></textarea></label>
+                    <button type="submit">Invia il parere</button>
+                </form>
+            </div>
+
+            <div class="mie" id="prenotazioni"></div>
+        </section>
+    </main>
+
+    <footer>Visit Sinis è la piattaforma di prenotazione della Fondazione Sinis Turismo, Cabras (OR).</footer>
+
+    <script src="js/comune.js"></script>
+    <script src="js/profilo.js"></script>
+</body>
+</html>

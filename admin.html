@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Sinis – Dashboard</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+    <header>
+        <span class="logo"><img src="img/logo.svg" alt="" width="46" height="28">Visit Sinis</span>
+        <nav>
+            <a href="operatore.html">Ingressi</a>
+            <a href="admin.html">Dashboard</a>
+            <a href="#" id="esci">Esci</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Dashboard</h1>
+        <p>I numeri si riferiscono alle visite svolte fino a oggi, compresi gli ingressi registrati oggi in biglietteria.</p>
+
+        <div class="numeri">
+            <div class="numero"><strong id="n-prenotazioni">–</strong>prenotazioni</div>
+            <div class="numero"><strong id="n-visitatori">–</strong>visitatori entrati</div>
+            <div class="numero"><strong id="n-riempimento">–</strong>riempimento medio delle fasce</div>
+            <div class="numero"><strong id="n-voto">–</strong>voto medio dei pareri</div>
+        </div>
+
+        <h2>Visitatori per luogo</h2>
+        <div class="pannello" id="per-sito"></div>
+
+        <h2>Ultimi pareri</h2>
+        <div class="tabella" id="feedback"></div>
+
+        <div id="esito" class="messaggio"></div>
+
+        <h2>Nuova fascia oraria</h2>
+        <form id="nuova-fascia" class="pannello">
+            <label>Visita
+                <select name="visita_id" required>
+                    <option value="1">I Giganti di Mont'e Prama</option>
+                    <option value="2">Dentro lo scavo</option>
+                    <option value="3">Tharros con la guida</option>
+                    <option value="4">Tharros in libertà</option>
+                    <option value="5">Stagni al tramonto</option>
+                </select>
+            </label>
+            <label>Data <input type="date" name="data" required></label>
+            <label>Ora <input type="time" name="ora_inizio" required></label>
+            <label>Capienza <input type="number" name="capienza" min="1" value="30" required></label>
+            <button type="submit">Aggiungi fascia</button>
+        </form>
+
+        <h2>Fasce dei prossimi 7 giorni</h2>
+        <div class="tabella" id="fasce"></div>
+
+        <h2 id="titolo-reperto">Nuovo reperto</h2>
+        <form id="modulo-reperto" class="pannello">
+            <input type="hidden" name="id">
+            <label>Luogo
+                <select name="sito_id" required>
+                    <option value="1">Museo civico di Cabras</option>
+                    <option value="2">Area di scavo di Mont'e Prama</option>
+                    <option value="3">Area archeologica di Tharros</option>
+                    <option value="4">Percorso degli stagni del Sinis</option>
+                </select>
+            </label>
+            <label>Nome <input name="nome" required></label>
+            <label>Epoca
+                <select name="epoca" required>
+                    <option>Età del Ferro</option>
+                    <option>Età punica</option>
+                    <option>Età romana</option>
+                </select>
+            </label>
+            <label>Materiale <input name="materiale"></label>
+            <label>Descrizione <textarea name="descrizione" rows="3"></textarea></label>
+            <input type="hidden" name="immagine">
+            <label>Immagine, JPG, PNG o WebP fino a 2 MB <input type="file" id="file-immagine" accept="image/jpeg,image/png,image/webp"></label>
+            <button type="submit">Salva reperto</button>
+            <button type="button" class="secondario" id="annulla-modifica" hidden>Annulla modifica</button>
+        </form>
+        <div id="esito-reperti" class="messaggio"></div>
+
+        <h2>Reperti in catalogo</h2>
+        <div class="tabella" id="reperti"></div>
+    </main>
+
+    <footer>Visit Sinis è la piattaforma di prenotazione della Fondazione Sinis Turismo, Cabras (OR).</footer>
+
+    <script src="js/comune.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
